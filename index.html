@@ -139,16 +139,16 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #00
 <div class="quiz-stats"><div class="stat"><span class="stat-icon">⭐</span><span class="stat-label">Seu XP</span><strong><span id="xp">0</span></strong></div><div class="stat"><span class="stat-icon">🔥</span><span class="stat-label">Streak</span><strong><span id="streak">0</span></strong></div><div class="stat"><span class="stat-icon">🏄‍♀️</span><span class="stat-label">Níveis</span><strong>4</strong></div></div>
 <section class="card quiz-card" aria-labelledby="quiz-heading"><div class="quiz-card-head"><div><span class="eyebrow">SUA JORNADA</span><h2 id="quiz-heading">Quiz do Surf</h2></div><span class="level-pill">🌊 ASF Quiz</span></div><div class="quiz-progress" aria-hidden="true"><span id="quizProgress"></span></div><p id="q" aria-live="polite"></p><div id="opts"></div><h3 id="fb" role="status" aria-live="polite"></h3></section>
 <section class="card info-card"><h2>📖 Sobre o ASF Quiz</h2><p>O ASF Quiz é o quiz diário de conhecimento do surf da <strong>ASF — Associação de Surf Feminino</strong>. Responda perguntas sobre lineup, swell, prioridade na onda, duck dive e segurança no mar, ganhe <strong>XP</strong> e mantenha seu <strong>streak</strong> 🔥 de acertos. Ideal para iniciantes que estão aprendendo os fundamentos do surf e para manas que querem testar o que já sabem!</p></section>
-<section class="card info-card"><h2>🎯 Como funciona</h2><ul style="padding-left:1.2rem;line-height:1.8"><li>Responda as perguntas do quiz do dia</li><li>Cada acerto vale <strong>+10 XP</strong>, acumulado no seu perfil ASF</li><li>Errou? Sem problema: a resposta certa aparece para você aprender</li><li>Acertos seguidos aumentam seu streak 🔥</li><li>Seu XP vale no ecossistema inteiro — confira o <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a></li></ul></section>
+<section class="card info-card"><h2>🎯 Como funciona</h2><ul style="padding-left:1.2rem;line-height:1.8"><li>Responda as perguntas do quiz do dia</li><li>Cada acerto vale <strong>+10 XP</strong>, acumulado no seu perfil ASF</li><li>Errou? Sem problema: a resposta certa aparece para você aprender</li><li>Acertos seguidos aumentam seu streak 🔥</li><li>Seu XP vale no ecossistema inteiro — confira o <a href="https://ranking.asf.surf/">ASF Ranking</a></li></ul></section>
 <section class="card info-card" id="faq"><h2>❓ Perguntas Frequentes (FAQ)</h2>
 <details style="margin:.5rem 0"><summary style="font-weight:600;cursor:pointer">O que é o lineup no surf?</summary><p style="margin-top:.3rem">O lineup é a área onde os surfistas esperam as ondas, além da zona de arrebentação.</p></details>
 <details style="margin:.5rem 0"><summary style="font-weight:600;cursor:pointer">O que significa swell?</summary><p style="margin-top:.3rem">Swell é uma série de ondas vinda do oceano, gerada por ventos distantes.</p></details>
 <details style="margin:.5rem 0"><summary style="font-weight:600;cursor:pointer">Quem tem prioridade na onda?</summary><p style="margin-top:.3rem">Tem prioridade quem está mais perto do pico da onda.</p></details>
 <details style="margin:.5rem 0"><summary style="font-weight:600;cursor:pointer">O que fazer ao ser pega por uma corrente de retorno?</summary><p style="margin-top:.3rem">Nade paralela à praia até sair da corrente, e só então retorne à areia.</p></details>
 </section>
-<section class="card info-card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. App principal: <a href="https://acarolmourad-commits.github.io/asf-app/">ASF App</a>.</p></section>
+<section class="card info-card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. App principal: <a href="https://asf.surf/">ASF App</a>.</p></section>
 </main>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
@@ -267,7 +267,7 @@ menu();
   if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',injectNav);}else{injectNav();}
 })();
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
